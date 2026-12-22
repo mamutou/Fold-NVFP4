@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript and the archived release."
+title: "Fold-NVFP4: analysis and quantization code for target- and model-specific precision allocation in co-folding"
+type: software
+version: 1.0.0
+date-released: 2026-12-19
+license: MIT
+authors:
+  - family-names: Ma
+    given-names: Guixing
+    affiliation: "Department of Biochemistry, SUSTech Homeostatic Medicine Institute, School of Medicine, Shenzhen Key Laboratory of Cell Microenvironment, Key University Laboratory of Metabolism and Health of Guangdong, Southern University of Science and Technology, Shenzhen 518055, China"
+  - family-names: Cao
+    given-names: Huiling
+    affiliation: "Department of Biochemistry, SUSTech Homeostatic Medicine Institute, School of Medicine, Shenzhen Key Laboratory of Cell Microenvironment, Key University Laboratory of Metabolism and Health of Guangdong, Southern University of Science and Technology, Shenzhen 518055, China"
+    email: "caohl@sustech.edu.cn"
+repository-code: "https://github.com/mamutou/Fold-NVFP4"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25510429"
+keywords:
+  - protein co-folding
+  - quantization
+  - NVFP4
+  - Boltz-2
+  - protein-protein assembly
+  - reproducibility
